@@ -1,0 +1,72 @@
+:root {
+
+  /* --------------------------------------------------------- */
+  --color-text: hsl(0, 0%, 20%);
+  --color-text-white: hsl(0, 0%, 93%);
+  --color-grey: hsl(0, 0%, 50%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-white-alpha10: hsla(0, 0%, 100%, 0.1);
+  --color-white-alpha20: hsla(0, 0%, 100%, 0.2);
+  --color-white-alpha30: hsla(0, 0%, 100%, 0.3);
+  /* --------------------------------------------------------- */
+  /* --------------------------------------------------------- */
+  --color-primary: hsla(190, 80%, 35%);
+  --color-primary-alpha: hsla(190, 80%, 35%, .7);
+
+  /* --------------------------------------------------------- */
+  --color-bg-front-face: hsla(190, 50%, 70%);
+  --color-bg-back-face: var(--color-primary);
+
+
+  /* --------------------------------------------------------- */
+  --color-bg-big-card: hsl(190, 100%, 99%);
+  --color-background: hsl(190, 100%, 95%);
+  --color-shadow-very-light: hsl(190, 50%, 85%);
+  --color-shadow-light: hsl(190, 50%, 80%);
+  --color-shadow-dark: hsl(190, 50%, 70%);
+  --color-shadow-very-dark: hsl(190, 50%, 40%);
+
+  /* --------------------------------------------------------- */
+  /* Change */
+  /* --------------------------------------------------------- */
+  /* --color-text: hsl(0, 0%, 20%);
+  --color-primary: hsl(4, 99%, 66%);
+  --color-primary-alpha: hsla(4, 99%, 66%, 0.7); */
+
+
+  /* --------------------------------------------------------- */
+
+  /* --color-bg-front-face: hsl(29, 79%, 72%);
+  --color-bg-back-face: hsl(4, 99%, 66%); */
+
+  /* --------------------------------------------------------- */
+  /* --color-bg-big-card: hsl(76, 57%, 95%);
+  --color-background: hsl(76, 57%, 91%);
+  --color-shadow-very-light: hsl(76, 40%, 80%);
+  --color-shadow-light: hsl(76, 40%, 75%);
+  --color-shadow-dark: hsl(76, 40%, 70%);
+  --color-shadow-very-dark: hsl(76, 40%, 30%); */
+
+  /* --------------------------------------------------------- */
+  /* Change */
+  /* --------------------------------------------------------- */
+  /* --color-primary: hsl(228, 2%, 20%);
+  --color-primary-alpha: hsla(240, 2%, 20%, 0.7); */
+
+
+  /* --------------------------------------------------------- */
+
+  /* --color-bg-front-face: hsl(0, 0%, 15%);
+  --color-bg-back-face: hsl(140, 38%, 28%); */
+
+  /* --------------------------------------------------------- */
+  /* --color-bg-big-card: hsl(34, 7%, 19%);
+  --color-background: hsl(0, 0%, 5%);
+  --color-shadow-very-light: hsl(0, 0%, 0%);
+  --color-shadow-light: hsl(0, 0%, 0%);
+  --color-shadow-dark: hsl(0, 0%, 0%);
+  --color-shadow-very-dark: hsl(0, 0%, 0%); */
+
+  /* --------------------------------------------------------- */
+
+}

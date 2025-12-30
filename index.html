@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Aditya Printing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&family=Patrick+Hand&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__section">
+      <div class="header__section-inner">
+        <div class="show-details u-flex-h">
+          <h2 class="logo heading-tertiary main-logo text-color">Aditya Printing Press</h2>
+          <div><img class="arrow-down" src="svgs/chevron-down.svg" alt=""></div>
+        </div>
+        <div class="color-radio-list">
+          <label class="radio-label">
+            <input class="light-color color-radio" name="color-input" value="light" type="radio" checked>
+            <span class="custom-radio-1"></span>
+          </label>
+
+          <label class="radio-label">
+            <input class="midium-color color-radio" name="color-input" value="medium" type="radio">
+            <span class="custom-radio-2"></span>
+          </label>
+
+          <label class="radio-label">
+            <input class="dark-color color-radio" name="color-input" value="dark" type="radio">
+            <span class="custom-radio-3"></span>
+          </label>
+
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section-message">
+      <img class="whatsapp-message-icon" src="svgs/whatsapp.svg" alt="">
+      <input name="message" type="text" class="message-box text-color">
+      </input>
+    </section>
+
+    <section class="section-shortcut">
+      <!-- <h3 class="card-heading heading-tertiary text-color u-center-text">Our Products & Services</h3> -->
+      <ul>
+        <li><a class="price-label-2" id="non-woven-bags" href="#non-woven-bags">Non Woven Bags</a></li>
+        <li><a class="price-label-2" href="#visiting-cards">Visiting Cards</a></li>
+        <li><a class="price-label-2" href="#">Shaadi Cards</a></li>
+        <li><a class="price-label-2" href="#">Digital Printing</a></li>
+        <li><a class="price-label-2" href="#">Flex Printing</a></li>
+      </ul>
+    </section>
+
+    <section class="section-main">
+      <div class="big-card">
+        <div>
+          <h3 class="card-heading heading-tertiary text-color">Non Woven Bags (Carry Bags) 🛍️</h3>
+        </div>
+        <div class="small-cards scroll-x  js-section-1">
+          <!-- Create html elements dynamically -->
+        </div>
+      </div>
+
+      <div class="note-card">
+        <div class="u-flex-h">
+          <div class="icon">📲</div>
+          <div class="u-flex-space-betwwen">
+            <div>
+              <h4 style="margin: 0;" class="card-heading heading-fourth text-color">Chat with Us</h4>
+              <h4 class="card-parah text-color">on Whatsapp</h4>
+            </div>
+            <a href="https://wa.me/918707760035?text=Hi" class="btn whatsapp-btn">
+              <img class="whatsapp-icon" src="svgs/whatsapp.svg" alt="">
+              <div class="whatsapp-text">Whatsapp</div>
+            </a>
+          </div>
+        </div>
+        <div class="horizontal-line"></div>
+        <div class="u-flex-space-betwwen">
+          <div class="card-parah text-color">Or call us to order on <span class="text-color"
+              style="font-weight: 700;">8707760035</span>
+          </div>
+          <a class="btn call-btn" href="tel:+918707760035">
+            <img class="call-icon" src="svgs/phone-call.svg" alt="">
+          </a>
+        </div>
+      </div>
+
+      <div class="big-card" id="visiting-cards">
+        <div>
+          <h3 class="card-heading heading-tertiary text-color">Explore these 🌟</h3>
+        </div>
+        <div class="small-cards scroll-x js-section-2">
+          <!-- Create html elements dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------- -->
+
+    <section class="section-owner-details u-hidden">
+      <div class="details-box">
+        <h3 class="details-logo logo heading-tertiary text-color">Aditya Printing Press</h3>
+        <ul class="small-box">
+          <li class="phone text-color">Phone No. - 8707760035, 8708717493</li>
+          <div class="horizontal-line"></div>
+          <li class="address text-color">Address - Kishan Chowk, Nahar Road, Captainganj, Kushinagar</li>
+        </ul>
+        <button class="close-btn btn">
+          <img class="close-icon" src="svgs/close.svg" alt="">
+        </button>
+      </div>
+    </section>
+
+    <section class="section-cart">
+      <img class="cart" src="svgs/cart3.svg" alt="cart">
+    </section>
+  </main>
+
+  <audio class="tap-sound" src="imgs/tap.mp3"></audio>
+  <script type="module" src="scripts/user.js"></script>
+  <script type="module" src="scripts/data.js"></script>
+  <script type="module" src="scripts/message.js"></script>
+  <script type="module" src="scripts/render.js"></script>
+  <script type="module" src="scripts/offset.js"></script>
+  <script type="module" src="scripts/utils.js"></script>
+  <script type="module" src="scripts/cart.js"></script>
+  <script type="module" src="scripts/addCart.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+.section-cart {}
+
+.cart {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6rem;
+  padding: 1.4rem;
+  border-radius: 1.8rem;
+  cursor: pointer;
+}
+
+.cart-close-icon {
+  position: absolute;
+  top: -.3rem;
+  right: 0;
+  width: 5rem;
+  height: 5rem;
+  transition: transform .2s;
+  cursor: pointer;
+}
+
+.cart-close-icon:hover {
+  transform: scale(.9);
+}
+
+.cart-close-icon:active {
+  transform: scale(.8);
+}
+
+.cart-text {
+  margin: .5rem 0 0 4rem;
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 400;
+}
+
+
+.item-top-details {
+  position: relative;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  display: flex;
+  gap: 3rem;
+  border-radius: 1.4rem;
+  border-bottom: .1rem solid rgba(255, 255, 255, 0.2);
+
+  .remove-item-icon {
+    position: absolute;
+    top: .6rem;
+    right: .6rem;
+    width: 2.6rem;
+    transform: rotate(45deg);
+    cursor: pointer;
+  }
+
+  .item-img {
+    margin: 0 1rem 0 0;
+    position: relative;
+    width: 5.6rem;
+    height: 8rem;
+
+
+    & img {
+      width: 7rem;
+      position: absolute;
+      top: 50%;
+      left: 60%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .item-size-type {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+
+  .item-name {
+    color: var(--color-text-white);
+  }
+
+  .item-size {
+    font-size: 2rem;
+    margin-left: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    color: var(--color-text-white);
+  }
+
+  .item-type {
+    display: inline-block;
+    /* margin-top: -1rem; */
+    padding: 0.3rem 1rem .5rem 1rem;
+    font-size: 1.2rem;
+    color: var(--color-text-white);
+    border-radius: .6rem;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+
+.item-bottom-details {
+  padding: 1.4rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .item-price {
+    color: var(--color-text-white);
+    font-size: 1.8rem;
+  }
+
+  .quantity-btn {
+    display: flex;
+    align-items: flex-end;
+    /* gap: 1.4rem; */
+    border-radius: 1rem;
+    /* padding: .2rem 1.3rem .2rem 1.3rem; */
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(.2rem);
+    color: var(--color-primary);
+    font-weight: 700;
+
+    .minus-btn,
+    .plus-btn {
+      font-size: 2.6rem;
+      color: var(--color-primary);
+      padding: .2rem 1.2rem;
+    }
+
+    .quantity-text {
+      font-size: 2rem;
+      margin-bottom: .3rem;
+      color: var(--color-primary);
+      padding: .2rem .2rem;
+    }
+  }
+}

@@ -1,0 +1,43 @@
+.message-box {
+  height: 5rem;
+  width: 100%;
+  padding-left: 5rem;
+  padding-right: 3rem;
+  font-size: 1.8rem;
+  border-radius: 2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(.8rem);
+  border: none;
+  /* box-shadow: .5rem .5rem 1rem rgba(10, 66, 31, 0.1),
+    -.5rem -.5rem 1rem rgba(10, 66, 31, 0.04),
+    inset -.06rem -.14rem .14rem rgba(255, 255, 255, 0.9),
+    inset .06rem .14rem .14rem rgba(255, 255, 255, 0.9); */
+
+  box-shadow: .5rem .5rem 1rem var(--color-shadow-dark),
+    -.5rem -.5rem 1rem var(--color-shadow-light),
+    inset 0rem -.2rem .4rem rgba(255, 255, 255, 0.118),
+    inset 0rem .2rem .4rem rgba(255, 255, 255, 0.146);
+
+  /* box-shadow: 0 .2rem .2rem white,
+    0 -.2rem .2rem white,
+    inset 0 .4rem .8rem rgba(0, 0, 0, 0.06),
+    inset 0 -.4rem .8rem rgba(0, 0, 0, 0.06); */
+}
+
+.message-box::placeholder {
+  color: hsl(0, 0%, 65%);
+}
+
+.message-box:focus {
+  outline: none;
+  box-shadow: 0 .3rem .6rem hsla(142, 50%, 45%, 0.5),
+    -.5rem -.5rem 1rem var(--color-shadow-light);
+}
+
+.whatsapp-message-icon {
+  position: absolute;
+  width: 3rem;
+  z-index: 100;
+  top: 1rem;
+  left: 1rem;
+}

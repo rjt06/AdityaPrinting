@@ -1,0 +1,24 @@
+.details-box {
+  width: 90%;
+  margin: 0 auto;
+  padding: 6rem 0;
+}
+
+.small-box {
+  margin-top: 3rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  border: .16rem solid var(--color-shadow-very-light);
+  border-radius: 2rem;
+  corner-shape: squircle;
+
+  padding: 1.2rem;
+  padding-left: 3rem;
+  box-shadow: 0 .5rem 1rem var(--color-shadow-dark);
+  background-color: white;
+}
+
+.details-logo {
+  display: inline-block;
+  margin: 0 auto;
+}

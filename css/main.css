@@ -1,0 +1,26 @@
+@import url("abstracts/variables.css");
+
+@import url("base/animations.css");
+@import url("base/base.css");
+@import url("base/typography.css");
+@import url("base/utilities.css");
+
+@import url("components/buttons.css");
+@import url("components/cards.css");
+@import url("components/objects.css");
+
+@import url("layout/cart.css");
+@import url("layout/footer.css");
+@import url("layout/grid.css");
+@import url("layout/header.css");
+@import url("layout/shortcut.css");
+@import url("layout/sidebar.css");
+
+@import url("pages/cart-page.css");
+@import url("pages/home-page.css");
+@import url("pages/details.css");
+@import url("pages/message.css");
+@import url("pages/login.css");
+
+@import url("themes/dark-mode.css");
+@import url("themes/light-mode.css");

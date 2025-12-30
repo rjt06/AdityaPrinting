@@ -1,0 +1,72 @@
+.btn,
+.btn:active,
+.btn:visited {
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-size: 1.6rem;
+  border-radius: 1.5rem;
+  padding: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button,
+a,
+input,
+li {
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .1s;
+}
+
+button:active,
+a:active {
+  transform: scale(.9);
+}
+
+.order-btn,
+.order-btn:active,
+.order-btn:visited {
+  width: 80%;
+  position: absolute;
+  bottom: 2rem;
+  border-radius: 1.4rem;
+  border: none;
+  color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(.2rem);
+  /* box-shadow: 0rem .12rem .12rem rgba(255, 255, 255, 0.6),
+    0rem -.12rem .12rem rgba(255, 255, 255, 0.6),
+    inset 0rem .18rem .18rem rgba(0, 0, 0, 0.04),
+    inset 0rem -.18rem .18rem rgba(0, 0, 0, 0.04); */
+}
+
+.whatsapp-btn,
+.whatsapp-btn:active,
+.whatsapp-btn:visited {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  color: hsl(142, 70%, 50%);
+  background-color: hsla(142, 70%, 50%, 0.08);
+  border: .14rem solid hsl(142, 70%, 50%);
+}
+
+.call-btn,
+.call-btn:active,
+.call-btn:visited {
+  color: var(--color-whatsapp);
+  background-color: rgba(37, 211, 101, 0.08);
+  border: .14rem solid hsl(142, 70%, 50%);
+}
+
+.close-btn,
+.close-btn:active {
+  margin: 0 auto;
+  margin-top: 3rem;
+  border-radius: 5rem;
+  background-color: white;
+  border: .16rem solid var(--color-shadow-very-light);
+  box-shadow: 0 .5rem 1rem var(--color-shadow-dark);
+}

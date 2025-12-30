@@ -1,0 +1,138 @@
+.header {
+  margin: 0;
+}
+
+.header__section {
+  padding: 0 1rem;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+  justify-content: space-between;
+  height: 12rem;
+  width: 100%;
+  /* background-color: rgb(234, 248, 255); */
+  background-image: linear-gradient(to bottom,
+      var(--color-background) 70%,
+      transparent 100%);
+  z-index: 100;
+}
+
+.header__section-inner {
+  margin-top: 3rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all .2s;
+}
+
+.logo {
+  font-weight: 500;
+  font-size: 3rem;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.logo {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.main-logo {
+  cursor: pointer;
+}
+
+.arrow-down {
+  width: 1.2rem;
+}
+
+.show-details {
+  cursor: pointer;
+  margin-left: 1.6rem;
+  transition: all .4s;
+}
+
+.color-radio-list {
+  display: flex;
+  gap: 1rem;
+  margin-right: 3rem;
+  margin-bottom: .4rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  cursor: pointer;
+}
+
+.color-radio {
+  display: none;
+}
+
+.color-radio:checked+.custom-radio-1::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3rem;
+  height: 3rem;
+  border: .3rem solid hsla(190, 80%, 35%);
+  border-radius: 50%;
+
+}
+
+.custom-radio-1 {
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: hsla(190, 80%, 35%);
+}
+
+
+.color-radio:checked+.custom-radio-2::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3rem;
+  height: 3rem;
+  border: .3rem solid hsl(4, 99%, 66%);
+  border-radius: 50%;
+
+}
+
+.custom-radio-2 {
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: hsl(4, 99%, 66%);
+
+}
+
+
+.color-radio:checked+.custom-radio-3::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3rem;
+  height: 3rem;
+  border: .3rem solid rgb(26, 26, 26);
+  border-radius: 50%;
+
+}
+
+.custom-radio-3 {
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: rgb(26, 26, 26);
+}

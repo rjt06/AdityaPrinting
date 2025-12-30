@@ -1,0 +1,37 @@
+.cart-main {
+  position: relative;
+  opacity: 0;
+  border-radius: 1.4rem;
+  transition: all .6s;
+  overflow: hidden;
+  height: 100%;
+}
+
+.cart-details-section {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.4rem;
+  margin-top: 1rem;
+}
+
+.cart-items {
+  height: calc(80vh - 20rem);
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+
+.cart-item {
+  border-radius: 1.4rem;
+  box-shadow: 0 .2rem .2rem rgba(255, 255, 255, 0.2);
+  border: .2rem solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 1rem;
+}
+
+
+.cart-billing {
+  min-height: 20rem;
+  width: 100%;
+  background-color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+}
